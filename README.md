@@ -75,3 +75,9 @@ npm run tauri build
 - Do not commit `.env`, local history files, generated data, `dist`, `node_modules`, or `src-tauri/target`.
 - Keep real machine-local configuration and generated installers out of the repository.
 - Review the repository before publishing to confirm no patient-identifiable example data or private notes were added locally.
+
+## Platform Note
+
+ENTAI Desktop is currently developed and tested as a Windows desktop application.
+
+A Dependabot advisory may appear for `glib` through Tauri's Linux GTK/WebKit dependency chain in `Cargo.lock`. This dependency is not used in the Windows build/runtime. The issue will be revisited if Linux builds are published or when upstream Tauri/Wry/WebKitGTK dependencies allow the fixed `glib` version.
